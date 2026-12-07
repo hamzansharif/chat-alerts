@@ -1,0 +1,6 @@
+{
+  "name": "chat-alerts",
+  "version": "0.4.0",
+  "description": "Chat Control: a live board of every Claude Code chat (needs you, working, active, idle) with task progress, plus a desktop notification, chime and toast when any chat or agent starts waiting on you.",
+  "types": "./types/index.d.ts"
+}

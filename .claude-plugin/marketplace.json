@@ -1,0 +1,11 @@
+{
+  "name": "chat-alerts",
+  "owner": { "name": "hamzansharif" },
+  "plugins": [
+    {
+      "name": "chat-alerts",
+      "source": "./",
+      "description": "Chat Control: a live board of every Claude Code chat, plus a notification, chime and toast when any chat or agent waits on you."
+    }
+  ]
+}
